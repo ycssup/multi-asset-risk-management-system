@@ -768,6 +768,7 @@ This makes the project more than a coding exercise. It is a practical simulation
 
 ## Disclaimer
 
-This project is for educational and demonstration purposes only.
+This project is licensed under the MIT License.
 
-It does not constitute investment advice, portfolio management advice, risk advisory service, or a recommendation to buy or sell any financial instrument.
+The project is intended for educational and portfolio demonstration purposes.  
+Market data used in this project is sourced from publicly available financial data APIs and is used only for analytical demonstration.
