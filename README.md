@@ -651,83 +651,27 @@ This is what turns technical analysis into decision-ready investment risk commun
 
 ---
 
-## How to Run the Project
+## How to View the Project
 
-### 1. Clone the repository
+This project is designed as a professional investment risk management case study.  
+The main purpose is to demonstrate the full workflow, analytical logic, risk methodology, and reporting outputs rather than provide a production deployment package.
 
-```bash
-git clone <repository-url>
-cd multi-asset-risk-management-system
-```
+To review the project, please refer to the following sections:
 
-### 2. Create a Python environment
+1. **Project Workflow**  
+   Review the end-to-end workflow from market data collection, database design, portfolio construction, risk analytics, stress testing, risk limit monitoring, P&L attribution, and final reporting.
 
-```bash
-python -m venv .venv
-```
+2. **Notebooks**  
+   The Jupyter notebooks in the `notebooks/` folder document each analytical module step by step.
 
-Activate the environment.
+3. **Output Tables**  
+   Key analytical results are saved in the `outputs/tables/` folder, including portfolio performance, VaR / Expected Shortfall, stress testing results, risk limit monitoring, and P&L attribution outputs.
 
-On Windows:
+4. **Charts**  
+   Visual outputs are saved in the `outputs/charts/` folder and are used to support portfolio risk analysis and reporting conclusions.
 
-```bash
-.venv\Scripts\activate
-```
-
-On macOS / Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-### 3. Install requirements
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure database connection
-
-Create a local `.env` file based on `.env.example`.
-
-Example:
-
-```text
-DATABASE_URL=your_postgresql_connection_string
-```
-
-Do not upload the `.env` file to GitHub.
-
-### 5. Run SQL setup
-
-Run the SQL files in the `sql/` folder to create the required PostgreSQL tables and views.
-
-Recommended order:
-
-```text
-01_create_tables.sql
-02_insert_sample_data.sql
-03_market_data_validation_queries.sql
-04_create_portfolio_positions.sql
-05_portfolio_exposure_queries.sql
-06_limit_monitoring_queries.sql
-07_risk_reporting_queries.sql
-```
-
-### 6. Run notebooks in order
-
-Recommended notebook order:
-
-```text
-02_load_market_data_to_postgresql.ipynb
-03_portfolio_analytics.ipynb
-04_portfolio_optimization.ipynb
-05_var_expected_shortfall.ipynb
-06_stress_testing_and_scenario_analysis.ipynb
-07_risk_limit_monitoring.ipynb
-08_pnl_attribution.ipynb
-09_reporting.ipynb
-```
+5. **Final Reporting Package**  
+   The final reporting module consolidates the main outputs into a professional investment risk reporting framework.
 
 ---
 
@@ -778,27 +722,6 @@ Sixth, the current reporting system uses static CSV files and PNG charts. A prod
 
 ---
 
-## Future Enhancements
-
-Planned future improvements include:
-
-* Power BI dashboard
-* Automated PDF or Excel report generation
-* Benchmark-relative performance analysis
-* Tracking error and information ratio
-* Factor exposure and factor attribution
-* Rolling risk reports
-* Liquidity-adjusted VaR
-* Drawdown recovery analysis
-* Multi-currency portfolio reporting
-* FX attribution
-* Database write-back for reporting outputs
-* Scheduled risk report generation
-* Portfolio rebalancing recommendations
-* More modular production-level Python package design
-
----
-
 ## Professional Relevance
 
 This project is designed to demonstrate practical skills relevant to roles such as:
@@ -824,7 +747,7 @@ Version 1 successfully builds an end-to-end multi-asset portfolio risk managemen
 The completed system includes:
 
 ```text
-Data Collection
+→ Data Collection
 → PostgreSQL Storage
 → Portfolio Construction
 → Portfolio Analytics
