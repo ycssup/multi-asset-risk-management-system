@@ -1,0 +1,11 @@
+ticker,growth_equity_beta,developed_ex_us_equity_beta,emerging_market_beta,gold_beta,reit_beta,liquidity_beta,asset_specific_method,model_notes
+SPY,0.0,0.0,0.0,0.0,0.0,0.1,Broad U.S. equity benchmark,SPY is modeled mainly through market beta. A small liquidity beta is included for broad market liquidity stress.
+QQQ,1.0,0.0,0.0,0.0,0.0,0.2,Growth equity overlay,QQQ receives growth equity sensitivity because growth and technology stocks are more exposed to valuation compression and risk sentiment.
+EFA,0.0,1.0,0.0,0.0,0.0,0.2,Developed ex-U.S. regional overlay,"EFA receives developed ex-U.S. equity sensitivity to reflect non-U.S. developed market regional, currency, and macro exposure."
+EEM,0.0,0.0,1.0,0.0,0.0,0.6,Emerging market overlay,EEM receives emerging market sensitivity and higher liquidity beta because emerging markets are more exposed to capital outflows and market liquidity stress.
+AGG,0.0,0.0,0.0,0.0,0.0,0.05,Aggregate bond liquidity proxy,AGG has low liquidity beta because it is a diversified high-quality aggregate bond ETF.
+TLT,0.0,0.0,0.0,0.0,0.0,0.0,Treasury duration exposure,TLT is modeled mainly through interest rate duration. No additional liquidity beta is assigned in this simplified framework.
+LQD,0.0,0.0,0.0,0.0,0.0,0.2,Investment grade credit liquidity proxy,LQD has moderate liquidity beta because investment grade credit can face spread widening and reduced liquidity during stress.
+HYG,0.0,0.0,0.0,0.0,0.0,0.7,High yield credit liquidity proxy,"HYG has high liquidity beta because high yield credit is more exposed to forced selling, spread widening, and risk appetite deterioration."
+GLD,0.0,0.0,0.0,1.0,0.0,0.0,Gold-specific factor exposure,GLD is modeled mainly through the gold-specific scenario shock. Gold beta is set to 1.00.
+VNQ,0.0,0.0,0.0,0.0,1.0,0.8,REIT-specific and liquidity overlay,"VNQ receives REIT-specific sensitivity and high liquidity beta because REITs are exposed to real estate fundamentals, financing conditions, and market liquidity."

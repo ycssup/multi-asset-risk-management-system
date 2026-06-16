@@ -1,0 +1,3 @@
+portfolio_type,portfolio_return,portfolio_volatility,sharpe_ratio,weight_AGG,weight_EEM,weight_EFA,weight_GLD,weight_HYG,weight_LQD,weight_QQQ,weight_SPY,weight_TLT,weight_VNQ
+Simulated Maximum Sharpe,10.86,10.3,1.05,4.05,2.96,0.84,34.77,10.17,10.8,24.77,1.59,7.26,2.78
+Simulated Minimum Volatility,5.46,6.91,0.79,28.69,1.08,4.16,8.0,18.92,27.01,5.0,5.03,1.65,0.46

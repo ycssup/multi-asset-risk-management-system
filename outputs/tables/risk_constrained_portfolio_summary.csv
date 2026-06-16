@@ -1,0 +1,2 @@
+portfolio_name,annualized_return,annualized_volatility,sharpe_ratio,equity_exposure,fixed_income_exposure,max_single_etf_weight
+Risk-Constrained Portfolio,0.10216466275047313,0.10240376470244007,0.9976651058419413,0.4496684369416256,0.4503315630583762,0.25

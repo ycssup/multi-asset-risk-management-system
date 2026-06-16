@@ -1,0 +1,6 @@
+portfolio_name,number_of_positions,max_single_etf_weight,top_holding,top_holding_weight
+Equal Weight Baseline Portfolio,10,0.100000000025862,QQQ,0.100000000025862
+Maximum Sharpe Portfolio,10,0.45099131458786285,GLD,0.45099131458786285
+Minimum Volatility Portfolio,10,0.808838688836847,AGG,0.808838688836847
+Risk-Constrained Portfolio,10,0.249999999999796,AGG,0.249999999999796
+Strategic Allocation Portfolio,10,0.2499999999699241,SPY,0.2499999999699241

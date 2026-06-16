@@ -1,0 +1,4 @@
+﻿ticker,liquidity_risk_rationale,calibration_method,requires_further_calibration
+EEM,"Emerging market equities may be more vulnerable to capital outflows, currency pressure, and liquidity stress.",Proxy-based classification using asset class and stress behavior.,Yes
+HYG,"High yield credit may face wider bid-ask spreads, forced selling, and reduced market depth during credit or liquidity stress.",Proxy-based classification using asset class and stress behavior.,Yes
+VNQ,"REITs may be affected by funding conditions, real estate liquidity, refinancing pressure, and market risk sentiment.",Proxy-based classification using asset class and stress behavior.,Yes

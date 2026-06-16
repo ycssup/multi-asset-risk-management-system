@@ -1,0 +1,31 @@
+scenario_name,portfolio_name,portfolio_market_value,number_of_positions,scenario_return,scenario_pnl,scenario_return_pct
+Credit Spread Widening,Equal Weight Baseline Portfolio,"$10,000,000",10,-7.77%,"$-777,028",-7.77%
+Credit Spread Widening,Risk-Constrained Portfolio,"$10,000,000",10,-7.29%,"$-728,681",-7.29%
+Credit Spread Widening,Strategic Allocation Portfolio,"$10,000,000",10,-7.15%,"$-714,919",-7.15%
+Credit Spread Widening,Maximum Sharpe Portfolio,"$10,000,000",10,-4.27%,"$-426,898",-4.27%
+Credit Spread Widening,Minimum Volatility Portfolio,"$10,000,000",10,-3.57%,"$-357,339",-3.57%
+Equity Crash,Equal Weight Baseline Portfolio,"$10,000,000",10,-15.33%,"$-1,533,444",-15.33%
+Equity Crash,Strategic Allocation Portfolio,"$10,000,000",10,-14.65%,"$-1,464,697",-14.65%
+Equity Crash,Risk-Constrained Portfolio,"$10,000,000",10,-13.80%,"$-1,379,782",-13.80%
+Equity Crash,Maximum Sharpe Portfolio,"$10,000,000",10,-12.42%,"$-1,242,365",-12.42%
+Equity Crash,Minimum Volatility Portfolio,"$10,000,000",10,-2.53%,"$-252,854",-2.53%
+Inflation Shock,Strategic Allocation Portfolio,"$10,000,000",10,-9.89%,"$-989,363",-9.89%
+Inflation Shock,Equal Weight Baseline Portfolio,"$10,000,000",10,-9.55%,"$-955,006",-9.55%
+Inflation Shock,Risk-Constrained Portfolio,"$10,000,000",10,-8.89%,"$-889,459",-8.89%
+Inflation Shock,Minimum Volatility Portfolio,"$10,000,000",10,-8.24%,"$-824,484",-8.24%
+Inflation Shock,Maximum Sharpe Portfolio,"$10,000,000",10,-3.10%,"$-310,413",-3.10%
+Interest Rate Shock,Equal Weight Baseline Portfolio,"$10,000,000",10,-11.84%,"$-1,183,636",-11.84%
+Interest Rate Shock,Strategic Allocation Portfolio,"$10,000,000",10,-11.28%,"$-1,128,323",-11.28%
+Interest Rate Shock,Risk-Constrained Portfolio,"$10,000,000",10,-10.66%,"$-1,066,188",-10.66%
+Interest Rate Shock,Minimum Volatility Portfolio,"$10,000,000",10,-9.83%,"$-983,026",-9.83%
+Interest Rate Shock,Maximum Sharpe Portfolio,"$10,000,000",10,-7.85%,"$-784,525",-7.85%
+Liquidity Shock,Equal Weight Baseline Portfolio,"$10,000,000",10,-12.05%,"$-1,205,207",-12.05%
+Liquidity Shock,Strategic Allocation Portfolio,"$10,000,000",10,-10.67%,"$-1,067,358",-10.67%
+Liquidity Shock,Risk-Constrained Portfolio,"$10,000,000",10,-10.55%,"$-1,055,069",-10.55%
+Liquidity Shock,Maximum Sharpe Portfolio,"$10,000,000",10,-8.36%,"$-836,086",-8.36%
+Liquidity Shock,Minimum Volatility Portfolio,"$10,000,000",10,-4.44%,"$-443,674",-4.44%
+Risk-On Rally,Minimum Volatility Portfolio,"$10,000,000",10,0.52%,"$52,179",0.52%
+Risk-On Rally,Maximum Sharpe Portfolio,"$10,000,000",10,5.93%,"$592,741",5.93%
+Risk-On Rally,Strategic Allocation Portfolio,"$10,000,000",10,6.24%,"$624,075",6.24%
+Risk-On Rally,Risk-Constrained Portfolio,"$10,000,000",10,6.24%,"$624,214",6.24%
+Risk-On Rally,Equal Weight Baseline Portfolio,"$10,000,000",10,6.43%,"$643,499",6.43%

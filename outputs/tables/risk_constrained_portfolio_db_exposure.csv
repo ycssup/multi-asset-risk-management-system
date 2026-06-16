@@ -1,0 +1,11 @@
+portfolio_name,position_date,ticker,asset_class,region,quantity,target_weight,adj_close_price,market_value,actual_weight
+Risk-Constrained Portfolio,2026-06-12,AGG,Investment Grade Bond,United States,25313.891717,0.25,98.76000213623048,2500000.00004723,0.249999999999796
+Risk-Constrained Portfolio,2026-06-12,EEM,Emerging Market Equity,Emerging Markets,0.0,0.0,67.87999725341797,0.0,0.0
+Risk-Constrained Portfolio,2026-06-12,EFA,Developed Market Equity,Developed Markets ex-US,0.0,0.0,105.0199966430664,0.0,0.0
+Risk-Constrained Portfolio,2026-06-12,GLD,Gold,Global / Commodity,2587.054323,0.1,386.5400085449219,1000000.0001186,0.1000000000098892
+Risk-Constrained Portfolio,2026-06-12,HYG,High Yield Credit,United States,0.0,0.0,79.94000244140625,0.0,0.0
+Risk-Constrained Portfolio,2026-06-12,LQD,Investment Grade Credit,United States,18377.356126,0.200332,109.01000213623048,2003315.63055353,0.20033156305140487
+Risk-Constrained Portfolio,2026-06-12,QQQ,US Equity,United States,3465.771906,0.25,721.3400268554688,2499999.99974897,0.24999999996997
+Risk-Constrained Portfolio,2026-06-12,SPY,US Equity,United States,2691.856245,0.199668,741.75,1996684.36972875,0.19966843696893993
+Risk-Constrained Portfolio,2026-06-12,TLT,Long Duration Treasury Bond,United States,0.0,0.0,85.7699966430664,0.0,0.0
+Risk-Constrained Portfolio,2026-06-12,VNQ,REIT,United States,0.0,0.0,98.51000213623048,0.0,0.0

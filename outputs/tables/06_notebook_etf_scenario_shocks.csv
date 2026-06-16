@@ -1,0 +1,61 @@
+scenario_name,ticker,asset_class,region,shock_return,shock_return_pct
+Credit Spread Widening,AGG,Investment Grade Bond,United States,-0.006039999999999999,-0.604
+Credit Spread Widening,EEM,Emerging Market Equity,Emerging Markets,-0.15047843953203405,-15.047843953203405
+Credit Spread Widening,EFA,Developed Market Equity,Developed Markets ex-US,-0.08688185690054262,-8.688185690054262
+Credit Spread Widening,GLD,Gold,Global / Commodity,0.04,4.0
+Credit Spread Widening,HYG,High Yield Credit,United States,-0.1613740967750431,-16.137409677504312
+Credit Spread Widening,LQD,Investment Grade Credit,United States,-0.1,-10.0
+Credit Spread Widening,QQQ,US Equity,United States,-0.13983493645048023,-13.983493645048023
+Credit Spread Widening,SPY,US Equity,United States,-0.10200000000000001,-10.200000000000001
+Credit Spread Widening,TLT,Long Duration Treasury Bond,United States,0.04611,4.611
+Credit Spread Widening,VNQ,REIT,United States,-0.11652846047738674,-11.652846047738674
+Equity Crash,AGG,Investment Grade Bond,United States,0.012600000000000002,1.2600000000000002
+Equity Crash,EEM,Emerging Market Equity,Emerging Markets,-0.33919609883008506,-33.919609883008505
+Equity Crash,EFA,Developed Market Equity,Developed Markets ex-US,-0.24320464225135655,-24.320464225135655
+Equity Crash,GLD,Gold,Global / Commodity,0.05,5.0
+Equity Crash,HYG,High Yield Credit,United States,-0.18558524193760773,-18.55852419376077
+Equity Crash,LQD,Investment Grade Credit,United States,-0.046,-4.6
+Equity Crash,QQQ,US Equity,United States,-0.34558734112620054,-34.55873411262005
+Equity Crash,SPY,US Equity,United States,-0.253,-25.3
+Equity Crash,TLT,Long Duration Treasury Bond,United States,0.07685,7.6850000000000005
+Equity Crash,VNQ,REIT,United States,-0.2603211511934669,-26.032115119346688
+Inflation Shock,AGG,Investment Grade Bond,United States,-0.07783999999999999,-7.783999999999999
+Inflation Shock,EEM,Emerging Market Equity,Emerging Markets,-0.09678275162562723,-9.678275162562723
+Inflation Shock,EFA,Developed Market Equity,Developed Markets ex-US,-0.0683054855204341,-6.8305485520434095
+Inflation Shock,GLD,Gold,Global / Commodity,0.08,8.0
+Inflation Shock,HYG,High Yield Credit,United States,-0.10194727742003448,-10.194727742003447
+Inflation Shock,LQD,Investment Grade Credit,United States,-0.138,-13.8
+Inflation Shock,QQQ,US Equity,United States,-0.1346679491603842,-13.466794916038419
+Inflation Shock,SPY,US Equity,United States,-0.081,-8.1
+Inflation Shock,TLT,Long Duration Treasury Bond,United States,-0.18444,-18.444
+Inflation Shock,VNQ,REIT,United States,-0.1520227683819094,-15.20227683819094
+Interest Rate Shock,AGG,Investment Grade Bond,United States,-0.0953,-9.53
+Interest Rate Shock,EEM,Emerging Market Equity,Emerging Markets,-0.09678275162562723,-9.678275162562723
+Interest Rate Shock,EFA,Developed Market Equity,Developed Markets ex-US,-0.0683054855204341,-6.8305485520434095
+Interest Rate Shock,GLD,Gold,Global / Commodity,-0.03,-3.0
+Interest Rate Shock,HYG,High Yield Credit,United States,-0.1110072774200345,-11.10072774200345
+Interest Rate Shock,LQD,Investment Grade Credit,United States,-0.162,-16.2
+Interest Rate Shock,QQQ,US Equity,United States,-0.12466794916038418,-12.466794916038419
+Interest Rate Shock,SPY,US Equity,United States,-0.081,-8.1
+Interest Rate Shock,TLT,Long Duration Treasury Bond,United States,-0.23054999999999998,-23.054999999999996
+Interest Rate Shock,VNQ,REIT,United States,-0.1840227683819094,-18.40227683819094
+Liquidity Shock,AGG,Investment Grade Bond,United States,-0.00754,-0.754
+Liquidity Shock,EEM,Emerging Market Equity,Emerging Markets,-0.21271765929805106,-21.271765929805106
+Liquidity Shock,EFA,Developed Market Equity,Developed Markets ex-US,-0.14432278535081394,-14.432278535081394
+Liquidity Shock,GLD,Gold,Global / Commodity,0.02,2.0
+Liquidity Shock,HYG,High Yield Credit,United States,-0.20019114516256464,-20.019114516256465
+Liquidity Shock,LQD,Investment Grade Credit,United States,-0.10600000000000001,-10.600000000000001
+Liquidity Shock,QQQ,US Equity,United States,-0.21375240467572032,-21.37524046757203
+Liquidity Shock,SPY,US Equity,United States,-0.155,-15.5
+Liquidity Shock,TLT,Long Duration Treasury Bond,United States,0.04611,4.611
+Liquidity Shock,VNQ,REIT,United States,-0.2317926907160801,-23.17926907160801
+Risk-On Rally,AGG,Investment Grade Bond,United States,-0.011959999999999998,-1.1959999999999997
+Risk-On Rally,EEM,Emerging Market Equity,Emerging Markets,0.14817412743844083,14.817412743844082
+Risk-On Rally,EFA,Developed Market Equity,Developed Markets ex-US,0.08345822828065114,8.345822828065113
+Risk-On Rally,GLD,Gold,Global / Commodity,-0.03,-3.0
+Risk-On Rally,HYG,High Yield Credit,United States,0.07790091613005172,7.790091613005172
+Risk-On Rally,LQD,Investment Grade Credit,United States,0.004,0.4
+Risk-On Rally,QQQ,US Equity,United States,0.17300192374057627,17.300192374057627
+Risk-On Rally,SPY,US Equity,United States,0.122,12.2
+Risk-On Rally,TLT,Long Duration Treasury Bond,United States,-0.04611,-4.611
+Risk-On Rally,VNQ,REIT,United States,0.12303415257286408,12.303415257286408

@@ -1,0 +1,11 @@
+portfolio_name,confidence_level,tail_probability,mean_daily_return_pct,daily_volatility_pct,z_score,parametric_var_pct,parametric_expected_shortfall_pct,parametric_var_usd,parametric_expected_shortfall_usd
+Equal Weight Baseline Portfolio,0.95,0.050000000000000044,0.03,0.65,-1.6449,1.04,1.32,104380.0,131730.0
+Equal Weight Baseline Portfolio,0.99,0.010000000000000009,0.03,0.65,-2.3263,1.49,1.71,148985.0,171164.0
+Maximum Sharpe Portfolio,0.95,0.050000000000000044,0.06,0.79,-1.6449,1.23,1.56,123495.0,156309.0
+Maximum Sharpe Portfolio,0.99,0.010000000000000009,0.06,0.79,-2.3263,1.77,2.04,177012.0,203623.0
+Minimum Volatility Portfolio,0.95,0.050000000000000044,0.01,0.31,-1.6449,0.51,0.64,50532.0,63614.0
+Minimum Volatility Portfolio,0.99,0.010000000000000009,0.01,0.31,-2.3263,0.72,0.82,71868.0,82478.0
+Risk-Constrained Portfolio,0.95,0.050000000000000044,0.04,0.65,-1.6449,1.02,1.29,102053.0,129008.0
+Risk-Constrained Portfolio,0.99,0.010000000000000009,0.04,0.65,-2.3263,1.46,1.68,146015.0,167874.0
+Strategic Allocation Portfolio,0.95,0.050000000000000044,0.03,0.65,-1.6449,1.03,1.3,102835.0,129814.0
+Strategic Allocation Portfolio,0.99,0.010000000000000009,0.03,0.65,-2.3263,1.47,1.69,146836.0,168715.0

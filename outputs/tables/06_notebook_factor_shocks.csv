@@ -1,0 +1,7 @@
+scenario_name,global_equity_shock,growth_equity_extra_shock,developed_ex_us_equity_extra_shock,emerging_market_extra_shock,rate_shock_bps,ig_spread_shock_bps,hy_spread_shock_bps,gold_shock,reit_extra_shock,liquidity_shock
+Equity Crash,-0.25,-0.05,-0.03,-0.1,-50,100,300,0.05,-0.05,-0.03
+Interest Rate Shock,-0.08,-0.03,0.0,-0.02,150,50,100,-0.03,-0.05,-0.01
+Credit Spread Widening,-0.1,-0.02,0.0,-0.05,-30,150,400,0.04,-0.03,-0.02
+Inflation Shock,-0.08,-0.04,0.0,-0.02,120,50,100,0.08,-0.03,-0.01
+Risk-On Rally,0.12,0.03,-0.02,0.03,30,-30,-100,-0.03,0.02,0.02
+Liquidity Shock,-0.15,-0.03,-0.01,-0.05,-30,150,400,0.02,-0.08,-0.05

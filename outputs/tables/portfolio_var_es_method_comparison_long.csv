@@ -1,0 +1,31 @@
+portfolio_name,confidence_level,method,var_pct,expected_shortfall_pct
+Equal Weight Baseline Portfolio,0.95,Historical,0.97,1.52
+Equal Weight Baseline Portfolio,0.95,Parametric,1.04,1.32
+Equal Weight Baseline Portfolio,0.95,Monte Carlo,1.05,1.32
+Equal Weight Baseline Portfolio,0.99,Historical,1.65,2.67
+Equal Weight Baseline Portfolio,0.99,Parametric,1.49,1.71
+Equal Weight Baseline Portfolio,0.99,Monte Carlo,1.5,1.73
+Maximum Sharpe Portfolio,0.95,Historical,1.21,1.84
+Maximum Sharpe Portfolio,0.95,Parametric,1.23,1.56
+Maximum Sharpe Portfolio,0.95,Monte Carlo,1.24,1.56
+Maximum Sharpe Portfolio,0.99,Historical,2.17,2.99
+Maximum Sharpe Portfolio,0.99,Parametric,1.77,2.04
+Maximum Sharpe Portfolio,0.99,Monte Carlo,1.76,2.02
+Minimum Volatility Portfolio,0.95,Historical,0.46,0.74
+Minimum Volatility Portfolio,0.95,Parametric,0.51,0.64
+Minimum Volatility Portfolio,0.95,Monte Carlo,0.5,0.63
+Minimum Volatility Portfolio,0.99,Historical,0.86,1.28
+Minimum Volatility Portfolio,0.99,Parametric,0.72,0.82
+Minimum Volatility Portfolio,0.99,Monte Carlo,0.72,0.82
+Risk-Constrained Portfolio,0.95,Historical,0.97,1.51
+Risk-Constrained Portfolio,0.95,Parametric,1.02,1.29
+Risk-Constrained Portfolio,0.95,Monte Carlo,1.03,1.29
+Risk-Constrained Portfolio,0.99,Historical,1.72,2.58
+Risk-Constrained Portfolio,0.99,Parametric,1.46,1.68
+Risk-Constrained Portfolio,0.99,Monte Carlo,1.46,1.68
+Strategic Allocation Portfolio,0.95,Historical,0.93,1.51
+Strategic Allocation Portfolio,0.95,Parametric,1.03,1.3
+Strategic Allocation Portfolio,0.95,Monte Carlo,1.03,1.3
+Strategic Allocation Portfolio,0.99,Historical,1.7,2.66
+Strategic Allocation Portfolio,0.99,Parametric,1.47,1.69
+Strategic Allocation Portfolio,0.99,Monte Carlo,1.47,1.69

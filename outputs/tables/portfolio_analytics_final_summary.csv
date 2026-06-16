@@ -1,0 +1,6 @@
+portfolio_name,annualized_return_pct,annualized_volatility_pct,sharpe_ratio,max_drawdown_pct
+Equal Weight Baseline Portfolio,8.26,10.39,0.79,-24.18
+Maximum Sharpe Portfolio,14.3,12.47,1.15,-22.26
+Minimum Volatility Portfolio,2.44,4.97,0.49,-17.01
+Risk-Constrained Portfolio,10.22,10.24,1.0,-22.9
+Strategic Allocation Portfolio,8.48,10.25,0.83,-23.89

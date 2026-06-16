@@ -1,0 +1,18 @@
+summary_category,summary_item,summary_value,description
+Notebook,Notebook name,08_pnl_attribution.ipynb,P&L attribution notebook for the multi-asset portfolio risk management system.
+Notebook,Module name,Module 9 — P&L Attribution,"Explains portfolio performance through ticker, asset class, and regional attribution."
+Coverage,Number of portfolios,5,Number of portfolios included in the attribution analysis.
+Coverage,Number of ETFs,10,Number of ETF tickers included in the attribution analysis.
+Coverage,Number of return dates,2877,Number of historical return dates used for attribution.
+Coverage,Return date range,2015-01-05 to 2026-06-12,Historical date range covered by the attribution analysis.
+Attribution Data,Daily ticker attribution records,143850,Number of daily portfolio-ticker attribution records.
+Attribution Data,Daily portfolio P&L records,14385,Number of daily portfolio-level P&L records.
+Attribution Summary,Ticker contribution summary records,50,Number of portfolio-ticker contribution summary records.
+Attribution Summary,Asset class contribution summary records,45,Number of portfolio-asset class contribution summary records.
+Attribution Summary,Regional contribution summary records,20,Number of portfolio-region contribution summary records.
+Output Tables,Output tables recorded in inventory,14,Number of output tables recorded before adding the final output summary table.
+Output Tables,Existing output table files,14,Number of output table files that exist in the output table folder.
+Charts,Chart files recorded in inventory,6,Number of chart files recorded in the chart inventory.
+Charts,Existing chart files,6,Number of chart files that exist in the output chart folder.
+Methodology,Attribution approach,Static-weight holdings-based attribution,Uses latest portfolio weights applied to historical ETF returns.
+Methodology,P&L convention,Return contribution × portfolio NAV,Estimated P&L contribution is calculated from return contribution and portfolio market value.

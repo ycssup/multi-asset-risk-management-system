@@ -1,0 +1,11 @@
+ticker,annualized_return_pct,annualized_volatility_pct,standalone_sharpe_ratio
+AGG,1.91,5.21,0.37
+EEM,9.22,20.81,0.44
+EFA,9.17,17.31,0.53
+GLD,11.97,15.99,0.75
+HYG,4.66,8.19,0.57
+LQD,3.02,8.36,0.36
+QQQ,20.2,21.9,0.92
+SPY,14.46,17.66,0.82
+TLT,0.4,14.86,0.03
+VNQ,7.59,20.31,0.37

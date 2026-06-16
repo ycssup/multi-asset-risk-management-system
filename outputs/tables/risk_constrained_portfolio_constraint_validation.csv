@@ -1,0 +1,8 @@
+constraint,actual_value,limit,rule,status
+Total Weight,1.0000000000000018,1.0,Equal to 100%,OK
+Max Single ETF Weight,0.25,0.25,Less than or equal to 25%,OK
+Equity Exposure,0.4496684369416256,0.6,Less than or equal to 60%,OK
+Fixed Income Exposure,0.4503315630583762,0.2,Greater than or equal to 20%,OK
+HYG Exposure,2.4020794752230888e-16,0.1,Less than or equal to 10%,OK
+GLD Exposure,0.1,0.1,Less than or equal to 10%,OK
+VNQ Exposure,0.0,0.1,Less than or equal to 10%,OK

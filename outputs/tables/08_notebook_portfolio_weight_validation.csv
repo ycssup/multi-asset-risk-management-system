@@ -1,0 +1,6 @@
+portfolio_name,number_of_positions,total_actual_weight,total_target_weight,total_market_value,total_actual_weight_pct,total_target_weight_pct
+Equal Weight Baseline Portfolio,10,1.0,1.0,10000000.0007377,100.0,100.0
+Maximum Sharpe Portfolio,10,1.0,1.0,9999999.99998619,100.0,100.0
+Minimum Volatility Portfolio,10,1.0,1.0,9999999.99995145,100.0,100.0
+Risk-Constrained Portfolio,10,1.0,1.0,10000000.00019708,100.0,100.0
+Strategic Allocation Portfolio,10,1.0,1.0,10000000.000176035,100.0,100.0

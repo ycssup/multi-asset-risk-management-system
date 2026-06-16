@@ -1,0 +1,11 @@
+tickers,asset_class,description
+SPY,US Equity,S&P 500 ETF
+QQQ,US Equity,Nasdaq 100 ETF
+EFA,Developed Market Equity,Developed Markets ex-US ETF
+EEM,Emerging Market Equity,Emerging Markets ETF
+AGG,Fixed Income,US Aggregate Bond ETF
+TLT,Fixed Income,Long-Term US Treasury ETF
+LQD,Credit,Investment Grade Corporate Bond ETF
+HYG,Credit,High Yield Corporate Bond ETF
+GLD,Commodity,Gold ETF
+VNQ,Real Estate,US REIT ETF

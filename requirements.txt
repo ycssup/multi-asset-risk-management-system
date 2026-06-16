@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+yfinance
+pandas-datareader
+sqlalchemy
+psycopg2-binary
+python-dotenv
+openpyxl
+jupyter
+notebook
+ipykernel
+tqdm

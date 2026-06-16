@@ -1,0 +1,9 @@
+﻿item,value
+number_of_saved_tables,22
+number_of_saved_charts,7
+tables_output_path,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables
+charts_output_path,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\charts
+main_monitoring_table,07_notebook_risk_limit_monitoring_results.csv
+main_breach_log,07_notebook_breach_log.csv
+main_action_table,07_notebook_risk_limit_monitoring_actions.csv
+main_action_summary,07_notebook_portfolio_action_summary.csv

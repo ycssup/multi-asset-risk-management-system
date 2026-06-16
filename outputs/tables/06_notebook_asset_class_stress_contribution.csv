@@ -1,0 +1,271 @@
+scenario_name,portfolio_name,asset_class,asset_class_weight,asset_class_stress_return,asset_class_stress_pnl,asset_class_weight_pct,asset_class_stress_return_pct
+Credit Spread Widening,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.008688185689696482,-86881.8569033741,9.9999999995882,-0.8688185689696482
+Credit Spread Widening,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.015047843952147496,-150478.43953257578,9.9999999992983,-1.5047843952147497
+Credit Spread Widening,Equal Weight Baseline Portfolio,Gold,0.100000000004483,0.00400000000017932,40000.000004744004,10.000000000448301,0.400000000017932
+Credit Spread Widening,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.016137409675688417,-161374.09676878873,9.99999999887473,-1.6137409675688417
+Credit Spread Widening,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,-0.0006039999999787813,-6040.0000002333845,9.999999999648699,-0.06039999999787814
+Credit Spread Widening,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.00999999999920317,-99999.99999940871,9.99999999920317,-0.9999999999203171
+Credit Spread Widening,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,0.004610999999809842,46110.00000149995,9.9999999995876,0.46109999998098417
+Credit Spread Widening,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.011652846047228863,-116528.46048088494,9.999999999562501,-1.1652846047228862
+Credit Spread Widening,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.02418349364989078,-241834.93651674798,20.0000000037885,-2.418349364989078
+Credit Spread Widening,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,Gold,0.45099131458786285,0.018039652583514514,180396.52583489602,45.09913145878628,1.8039652583514514
+Credit Spread Widening,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,-0.0007241569603484144,-7241.569603474143,11.989353648152559,-0.07241569603484144
+Credit Spread Widening,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.060005289580650434,-600052.8958056757,42.91151489306116,-6.000528958065043
+Credit Spread Widening,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.030848483927286792,-308484.8392713702,19.11613111631531,-3.0848483927286794
+Credit Spread Widening,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.004885385680574555,-48853.85680550837,80.8838688836847,-0.4885385680574555
+Credit Spread Widening,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,Gold,0.1000000000098892,0.004000000000395568,40000.000004744004,10.000000000988921,0.4000000000395568
+Credit Spread Widening,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,-0.0015099999999987678,-15100.00000028527,24.9999999999796,-0.1509999999998768
+Credit Spread Widening,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.02003315630514049,-200331.56305535304,20.033156305140487,-2.0033156305140487
+Credit Spread Widening,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Credit Spread Widening,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.055324914679252685,-553249.1468034303,44.96684369389099,-5.532491467925269
+Credit Spread Widening,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.008688185690184468,-86881.85690337411,10.000000000149866,-0.8688185690184468
+Credit Spread Widening,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.007523921976496356,-75239.21976628804,4.999999999929992,-0.7523921976496356
+Credit Spread Widening,Strategic Allocation Portfolio,Gold,0.030000000006895195,0.001200000000275808,12000.00000296932,3.0000000006895196,0.1200000000275808
+Credit Spread Widening,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.008068704838297391,-80687.04838439428,4.9999999997181925,-0.8068704838297391
+Credit Spread Widening,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,-0.0012079999999657668,-12079.999999870319,19.99999999943323,-0.12079999999657669
+Credit Spread Widening,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.009999999999764836,-99999.99999940871,9.999999999764835,-0.9999999999764836
+Credit Spread Widening,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,0.004611000000068826,46110.00000149995,10.000000000149264,0.46110000000688256
+Credit Spread Widening,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.0023305692095766605,-23305.692096176866,2.000000000024823,-0.23305692095766606
+Credit Spread Widening,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.039483493646382095,-394834.93647077144,35.000000000140275,-3.9483493646382097
+Equity Crash,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.024320464224134135,-243204.64225928258,9.9999999995882,-2.4320464224134133
+Equity Crash,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.033919609880628365,-339196.09883130615,9.9999999992983,-3.3919609880628365
+Equity Crash,Equal Weight Baseline Portfolio,Gold,0.100000000004483,0.005000000000224151,50000.00000593001,10.000000000448301,0.5000000000224151
+Equity Crash,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.018558524191672438,-185585.241930415,9.99999999887473,-1.8558524191672439
+Equity Crash,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,0.0012599999999557364,12600.000000486867,9.999999999648699,0.12599999999557365
+Equity Crash,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.004599999999633458,-45999.999999728,9.99999999920317,-0.4599999999633458
+Equity Crash,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,0.00768499999968307,76850.00000249993,9.9999999995876,0.7684999999683071
+Equity Crash,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.026032115118207785,-260321.15120128175,9.999999999562501,-2.6032115118207786
+Equity Crash,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.05985873412459945,-598587.3412901523,20.0000000037885,-5.985873412459945
+Equity Crash,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Gold,0.45099131458786285,0.022549565729393144,225495.65729362002,45.09913145878628,2.254956572939314
+Equity Crash,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,0.0015106585596672225,15106.585596651363,11.989353648152559,0.15106585596672226
+Equity Crash,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.1482967633559036,-1482967.633556988,42.91151489306116,-14.829676335590362
+Equity Crash,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.03547671818132408,-354767.1818115184,19.11613111631531,-3.547671818132408
+Equity Crash,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,0.010191367479344272,101913.67479294793,80.8838688836847,1.0191367479344273
+Equity Crash,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Gold,0.1000000000098892,0.0050000000004944605,50000.00000593001,10.000000000988921,0.500000000049446
+Equity Crash,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,0.00314999999999743,31500.000000595104,24.9999999999796,0.314999999999743
+Equity Crash,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.009215251900364624,-92152.51900546238,20.033156305140487,-0.9215251900364624
+Equity Crash,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.13691294982431396,-1369129.4982701223,44.96684369389099,-13.691294982431396
+Equity Crash,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.024320464225500132,-243204.64225928258,10.000000000149866,-2.4320464225500134
+Equity Crash,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.01695980494126679,-169598.0494156534,4.999999999929992,-1.695980494126679
+Equity Crash,Strategic Allocation Portfolio,Gold,0.030000000006895195,0.0015000000003447598,15000.000003711652,3.0000000006895196,0.15000000003447597
+Equity Crash,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.009279262096357392,-92792.6209652074,4.9999999997181925,-0.9279262096357392
+Equity Crash,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,0.002519999999928587,25199.99999972948,19.99999999943323,0.2519999999928587
+Equity Crash,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.0045999999998918234,-45999.999999727996,9.999999999764835,-0.45999999998918234
+Equity Crash,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,0.00768500000011471,76850.00000249993,10.000000000149264,0.768500000011471
+Equity Crash,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.005206423023933957,-52064.23024025608,2.000000000024823,-0.5206423023933957
+Equity Crash,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.09780873411588947,-978087.3411761124,35.000000000140275,-9.780873411588948
+Inflation Shock,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.006830548551762127,-68305.48552266016,9.9999999995882,-0.6830548551762127
+Inflation Shock,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.009678275161883599,-96782.75162597565,9.9999999992983,-0.9678275161883598
+Inflation Shock,Equal Weight Baseline Portfolio,Gold,0.100000000004483,0.00800000000035864,80000.00000948801,10.000000000448301,0.800000000035864
+Inflation Shock,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.010194727740856266,-101947.27741608332,9.99999999887473,-1.0194727740856266
+Inflation Shock,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,-0.007783999999726547,-77840.00000300774,9.999999999648699,-0.7783999999726547
+Inflation Shock,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.013799999998900376,-137999.99999918402,9.99999999920317,-1.3799999998900376
+Inflation Shock,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,-0.018443999999239367,-184440.0000059998,9.9999999995876,-1.8443999999239367
+Inflation Shock,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.015202276837525841,-152022.76838647315,9.999999999562501,-1.520227683752584
+Inflation Shock,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.021566794920495062,-215667.94922086046,20.0000000037885,-2.156679492049506
+Inflation Shock,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,Gold,0.45099131458786285,0.03607930516702903,360793.05166979204,45.09913145878628,3.6079305167029028
+Inflation Shock,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,-0.009332512879721951,-93325.12879709063,11.989353648152559,-0.9332512879721951
+Inflation Shock,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.05778805706013829,-577880.5706005848,42.91151489306116,-5.778805706013829
+Inflation Shock,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.0194883752211275,-194883.75221032885,19.11613111631531,-1.94883752211275
+Inflation Shock,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.06296000353906016,-629600.0353875449,80.8838688836847,-6.296000353906016
+Inflation Shock,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,Gold,0.1000000000098892,0.008000000000791136,80000.00000948801,10.000000000988921,0.8000000000791136
+Inflation Shock,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,-0.01945999999998412,-194600.00000367637,24.9999999999796,-1.945999999998412
+Inflation Shock,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.027645755701093875,-276457.5570163872,20.033156305140487,-2.7645755701093875
+Inflation Shock,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Inflation Shock,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.0498401306805361,-498401.3068151836,44.96684369389099,-4.98401306805361
+Inflation Shock,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.006830548552145776,-68305.48552266018,10.000000000149866,-0.6830548552145775
+Inflation Shock,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.004839137581213606,-48391.37581298792,4.999999999929992,-0.4839137581213606
+Inflation Shock,Strategic Allocation Portfolio,Gold,0.030000000006895195,0.002400000000551616,24000.00000593864,3.0000000006895196,0.2400000000551616
+Inflation Shock,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.005097363870714429,-50973.6387080416,4.9999999997181925,-0.5097363870714429
+Inflation Shock,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,-0.015567999999558824,-155679.99999832874,19.99999999943323,-1.5567999999558824
+Inflation Shock,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.013799999999675473,-137999.99999918402,9.999999999764835,-1.3799999999675472
+Inflation Shock,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,-0.018444000000275303,-184440.0000059998,10.000000000149264,-1.8444000000275302
+Inflation Shock,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.0030404553676759245,-30404.553677294472,2.000000000024823,-0.30404553676759244
+Inflation Shock,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.033716794917841436,-337167.9491843497,35.000000000140275,-3.3716794917841435
+Interest Rate Shock,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.006830548551762127,-68305.48552266016,9.9999999995882,-0.6830548551762127
+Interest Rate Shock,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.009678275161883599,-96782.75162597565,9.9999999992983,-0.9678275161883598
+Interest Rate Shock,Equal Weight Baseline Portfolio,Gold,0.100000000004483,-0.00300000000013449,-30000.000003558,10.000000000448301,-0.300000000013449
+Interest Rate Shock,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.011100727740754318,-111007.2774157322,9.99999999887473,-1.110072774075432
+Interest Rate Shock,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,-0.00952999999966521,-95300.00000368239,9.999999999648699,-0.9529999999665211
+Interest Rate Shock,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.016199999998709136,-161999.9999990421,9.99999999920317,-1.6199999998709136
+Interest Rate Shock,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,-0.023054999999049208,-230550.00000749977,9.9999999995876,-2.305499999904921
+Interest Rate Shock,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.01840227683738584,-184022.76838743378,9.999999999562501,-1.840227683738584
+Interest Rate Shock,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.020566794920236442,-205667.94921753657,20.0000000037885,-2.056679492023644
+Interest Rate Shock,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,Gold,0.45099131458786285,-0.013529739437635885,-135297.39437617201,45.09913145878628,-1.3529739437635886
+Interest Rate Shock,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,-0.011425854026689388,-114258.54026673609,11.989353648152559,-1.1425854026689388
+Interest Rate Shock,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.05349690557083217,-534969.055707583,42.91151489306116,-5.349690557083217
+Interest Rate Shock,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.02122029670026567,-212202.96700162647,19.11613111631531,-2.122029670026567
+Interest Rate Shock,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.0770823270461515,-770823.2704577728,80.8838688836847,-7.708232704615151
+Interest Rate Shock,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,Gold,0.1000000000098892,-0.003000000000296676,-30000.000003558,10.000000000988921,-0.3000000000296676
+Interest Rate Shock,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,-0.023824999999980556,-238250.00000450102,24.9999999999796,-2.3824999999980556
+Interest Rate Shock,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.03245371321432759,-324537.1321496719,20.033156305140487,-3.245371321432759
+Interest Rate Shock,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.047340130680836395,-473401.30681769387,44.96684369389099,-4.734013068083639
+Interest Rate Shock,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.006830548552145776,-68305.48552266018,10.000000000149866,-0.6830548552145775
+Interest Rate Shock,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.004839137581213606,-48391.37581298792,4.999999999929992,-0.4839137581213606
+Interest Rate Shock,Strategic Allocation Portfolio,Gold,0.030000000006895195,-0.0009000000002068558,-9000.000002226989,3.0000000006895196,-0.09000000002068557
+Interest Rate Shock,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.005550363870688898,-55503.638707866034,4.9999999997181925,-0.5550363870688898
+Interest Rate Shock,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,-0.019059999999459867,-190599.99999795388,19.99999999943323,-1.9059999999459867
+Interest Rate Shock,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.016199999999619033,-161999.9999990421,9.999999999764835,-1.6199999999619032
+Interest Rate Shock,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,-0.023055000000344127,-230550.00000749974,10.000000000149264,-2.305500000034413
+Interest Rate Shock,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.0036804553676838677,-36804.55367748657,2.000000000024823,-0.36804553676838675
+Interest Rate Shock,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.032716794917526645,-327167.9491810258,35.000000000140275,-3.2716794917526646
+Liquidity Shock,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.014432278534487072,-144322.78535551744,9.9999999995882,-1.4432278534487073
+Liquidity Shock,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.021271765928312463,-212717.6592988168,9.9999999992983,-2.1271765928312463
+Liquidity Shock,Equal Weight Baseline Portfolio,Gold,0.100000000004483,0.00200000000008966,20000.000002372002,10.000000000448301,0.200000000008966
+Liquidity Shock,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.020019114514003775,-200191.14515480585,9.99999999887473,-2.0019114514003773
+Liquidity Shock,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,-0.000753999999973512,-7540.000000291346,9.999999999648699,-0.0753999999973512
+Liquidity Shock,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.010599999999155361,-105999.99999937323,9.99999999920317,-1.059999999915536
+Liquidity Shock,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,0.004610999999809842,46110.00000149995,9.9999999995876,0.46109999998098417
+Liquidity Shock,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.02317926907059392,-231792.69072303854,9.999999999562501,-2.317926907059392
+Liquidity Shock,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.03687524047496366,-368752.40477683954,20.0000000037885,-3.687524047496366
+Liquidity Shock,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,Gold,0.45099131458786285,0.009019826291757257,90198.26291744801,45.09913145878628,0.9019826291757257
+Liquidity Shock,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,-0.0009039972650707028,-9039.972650694544,11.989353648152559,-0.09039972650707029
+Liquidity Shock,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.09172439496669808,-917243.9496657142,42.91151489306116,-9.172439496669808
+Liquidity Shock,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.038268801792528964,-382688.0179234317,19.11613111631531,-3.8268801792528966
+Liquidity Shock,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.006098643713829826,-60986.43713800217,80.8838688836847,-0.6098643713829826
+Liquidity Shock,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,Gold,0.1000000000098892,0.002000000000197784,20000.000002372002,10.000000000988921,0.2000000000197784
+Liquidity Shock,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,-0.0018849999999984617,-18850.000000356114,24.9999999999796,-0.18849999999984618
+Liquidity Shock,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.02123514568344892,-212351.45683867423,20.033156305140487,-2.123514568344892
+Liquidity Shock,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Liquidity Shock,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.08438670889269678,-843867.0889435989,44.96684369389099,-8.438670889269678
+Liquidity Shock,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.014432278535297684,-144322.78535551744,10.000000000149866,-1.4432278535297685
+Liquidity Shock,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.010635882964753634,-106358.82964940862,4.999999999929992,-1.0635882964753633
+Liquidity Shock,Strategic Allocation Portfolio,Gold,0.030000000006895195,0.000600000000137904,6000.00000148466,3.0000000006895196,0.0600000000137904
+Liquidity Shock,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.010009557257564078,-100095.57257740281,4.9999999997181925,-1.000955725756408
+Liquidity Shock,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,-0.0015079999999572655,-15079.999999838115,19.99999999943323,-0.15079999999572655
+Liquidity Shock,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.010599999999750725,-105999.99999937322,9.999999999764835,-1.0599999999750724
+Liquidity Shock,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,0.004611000000068826,46110.00000149995,10.000000000149264,0.46110000000688256
+Liquidity Shock,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.00463585381437914,-46358.538144607475,2.000000000024823,-0.463585381437914
+Liquidity Shock,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.06012524046963891,-601252.4047069731,35.000000000140275,-6.0125240469638905
+Risk-On Rally,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,0.008345822827721432,83458.22828337105,9.9999999995882,0.8345822827721432
+Risk-On Rally,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,0.014817412742804344,148174.12743897425,9.9999999992983,1.4817412742804343
+Risk-On Rally,Equal Weight Baseline Portfolio,Gold,0.100000000004483,-0.00300000000013449,-30000.000003558,10.000000000448301,-0.300000000013449
+Risk-On Rally,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,0.007790091612128576,77900.91612703251,9.99999999887473,0.7790091612128576
+Risk-On Rally,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,-0.0011959999999579844,-11960.000000462134,9.999999999648699,-0.11959999999579844
+Risk-On Rally,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,0.0003999999999681268,3999.999999976348,9.99999999920317,0.03999999999681268
+Risk-On Rally,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,-0.004610999999809842,-46110.00000149995,9.9999999995876,-0.46109999998098417
+Risk-On Rally,Equal Weight Baseline Portfolio,REIT,0.099999999995625,0.012303415256748135,123034.15257655758,9.999999999562501,1.2303415256748136
+Risk-On Rally,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,0.029500192379998607,295001.92382174835,20.0000000037885,2.950019237999861
+Risk-On Rally,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,Gold,0.45099131458786285,-0.013529739437635885,-135297.39437617201,45.09913145878628,-1.3529739437635886
+Risk-On Rally,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,-0.0014339266963190457,-14339.266963170654,11.989353648152559,-0.14339266963190456
+Risk-On Rally,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,0.07423774627121969,742377.4627111717,42.91151489306116,7.423774627121969
+Risk-On Rally,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,0.014891641268231507,148916.41268159208,19.11613111631531,1.4891641268231508
+Risk-On Rally,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.009673710718488689,-96737.10718441723,80.8838688836847,-0.967371071848869
+Risk-On Rally,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,Gold,0.1000000000098892,-0.003000000000296676,-30000.000003558,10.000000000988921,-0.3000000000296676
+Risk-On Rally,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,-0.0029899999999975597,-29900.00000056487,24.9999999999796,-0.29899999999975596
+Risk-On Rally,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,0.0008013262522056196,8013.262522214121,20.033156305140487,0.08013262522056196
+Risk-On Rally,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Risk-On Rally,Risk-Constrained Portfolio,US Equity,0.4496684369389099,0.06761003024015949,676100.3024149196,44.96684369389099,6.761003024015949
+Risk-On Rally,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,0.00834582282819019,83458.22828337105,10.000000000149866,0.8345822828190189
+Risk-On Rally,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,0.007408706371818308,74087.06371948727,4.999999999929992,0.7408706371818308
+Risk-On Rally,Strategic Allocation Portfolio,Gold,0.030000000006895195,-0.0009000000002068558,-9000.000002226989,3.0000000006895196,-0.09000000002068557
+Risk-On Rally,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,0.0038950458062830553,38950.45806351622,4.9999999997181925,0.3895045806283055
+Risk-On Rally,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,-0.002391999999932214,-23919.999999743217,19.99999999943323,-0.2391999999932214
+Risk-On Rally,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,0.00039999999999059337,3999.9999999763477,9.999999999764835,0.03999999999905934
+Risk-On Rally,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,-0.004611000000068826,-46110.00000149995,10.000000000149264,-0.46110000000688256
+Risk-On Rally,Strategic Allocation Portfolio,REIT,0.02000000000024823,0.0024606830514878222,24606.830515311387,2.000000000024823,0.24606830514878222
+Risk-On Rally,Strategic Allocation Portfolio,US Equity,0.35000000000140274,0.04780019237583423,478001.92376675684,35.000000000140275,4.780019237583423

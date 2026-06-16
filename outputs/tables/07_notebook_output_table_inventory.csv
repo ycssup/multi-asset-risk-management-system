@@ -1,0 +1,23 @@
+﻿file_name,rows,columns,file_path,file_size_kb,saved
+07_notebook_action_summary_by_category.csv,9,7,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_action_summary_by_category.csv,0.38,True
+07_notebook_asset_class_limit_definitions.csv,9,14,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_asset_class_limit_definitions.csv,4.81,True
+07_notebook_asset_class_limit_results.csv,45,21,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_asset_class_limit_results.csv,26.81,True
+07_notebook_breach_action_log.csv,18,30,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_breach_action_log.csv,14.06,True
+07_notebook_breach_log.csv,18,25,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_breach_log.csv,10.61,True
+07_notebook_concentration_limit_results.csv,15,19,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_concentration_limit_results.csv,7.33,True
+07_notebook_high_priority_actions.csv,13,30,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_high_priority_actions.csv,10.07,True
+07_notebook_limit_category_summary.csv,9,9,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_limit_category_summary.csv,0.59,True
+07_notebook_liquidity_limit_results.csv,5,24,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_liquidity_limit_results.csv,3.82,True
+07_notebook_liquidity_sensitive_tickers.csv,3,4,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_liquidity_sensitive_tickers.csv,0.65,True
+07_notebook_portfolio_action_summary.csv,5,10,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_portfolio_action_summary.csv,0.78,True
+07_notebook_portfolio_breach_summary.csv,5,9,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_portfolio_breach_summary.csv,0.46,True
+07_notebook_region_limit_definitions.csv,4,14,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_region_limit_definitions.csv,2.45,True
+07_notebook_regional_limit_results.csv,20,21,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_regional_limit_results.csv,13.22,True
+07_notebook_risk_limit_definitions.csv,22,15,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_risk_limit_definitions.csv,11.14,True
+07_notebook_risk_limit_framework.csv,9,14,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_risk_limit_framework.csv,3.8,True
+07_notebook_risk_limit_monitoring_actions.csv,110,30,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_risk_limit_monitoring_actions.csv,81.55,True
+07_notebook_risk_limit_monitoring_results.csv,110,25,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_risk_limit_monitoring_results.csv,65.87,True
+07_notebook_risk_limit_summary.csv,4,3,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_risk_limit_summary.csv,0.45,True
+07_notebook_stress_loss_limit_results.csv,5,25,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_stress_loss_limit_results.csv,3.45,True
+07_notebook_var_es_limit_results.csv,10,21,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_var_es_limit_results.csv,5.52,True
+07_notebook_vol_drawdown_limit_results.csv,10,19,d:\AI Tools\GitHub\multi-asset-risk-management-system\outputs\tables\07_notebook_vol_drawdown_limit_results.csv,4.72,True

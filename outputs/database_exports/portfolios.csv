@@ -1,0 +1,6 @@
+portfolio_id,portfolio_name,portfolio_type,base_currency,initial_nav,inception_date,description,created_at
+1,Equal Weight Baseline Portfolio,Equal Weight,USD,10000000.0,2015-01-02,A simulated USD 10 million equal-weight multi-asset ETF portfolio used as the baseline portfolio.,2026-06-14 08:17:50.021918
+4,Strategic Allocation Portfolio,Strategic Allocation,USD,10000000.0,2015-01-02,A simulated USD 10 million multi-asset ETF portfolio based on strategic asset allocation weights.,2026-06-14 11:37:17.818991
+10,Maximum Sharpe Portfolio,Optimized / Maximum Sharpe,USD,10000000.0,2026-06-12,"Portfolio optimized to maximize Sharpe ratio using scipy optimization. Long-only and fully invested, without additional exposure constraints.",2026-06-15 07:55:35.981223
+11,Minimum Volatility Portfolio,Optimized / Minimum Volatility,USD,10000000.0,2026-06-12,"Portfolio optimized to minimize annualized volatility using scipy optimization. Long-only and fully invested, without additional exposure constraints.",2026-06-15 07:55:39.782404
+9,Risk-Constrained Portfolio,Optimized / Risk-Constrained,USD,10000000.0,2026-06-12,"Portfolio optimized using maximum Sharpe objective under realistic investment risk constraints, including equity exposure, fixed income minimum, single ETF concentration, HYG, GLD, and VNQ limits.",2026-06-15 07:46:32.805819

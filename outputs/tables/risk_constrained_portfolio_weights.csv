@@ -1,0 +1,11 @@
+ticker,asset_class,region,risk_constrained_weight
+AGG,Investment Grade Bond,United States,0.25
+EEM,Emerging Market Equity,Emerging Markets,0.0
+EFA,Developed Market Equity,Developed Markets ex-US,0.0
+GLD,Gold,Global / Commodity,0.1
+HYG,High Yield Credit,United States,2.4020794752230888e-16
+LQD,Investment Grade Credit,United States,0.20033156305837593
+QQQ,US Equity,United States,0.24999999999999997
+SPY,US Equity,United States,0.19966843694162562
+TLT,Long Duration Treasury Bond,United States,0.0
+VNQ,REIT,United States,0.0

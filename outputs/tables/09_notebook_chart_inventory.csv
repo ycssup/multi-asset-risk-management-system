@@ -1,0 +1,7 @@
+chart_file,chart_category,chart_purpose,image_width_px,image_height_px,file_size_kb,file_exists,image_read_status,file_path
+09_notebook_final_portfolio_risk_return_scatter.png,Risk-Return Summary,"Compare portfolio return, volatility, and Sharpe ratio.",2947,1752,199.4,True,Readable,..\outputs\charts\09_notebook_final_portfolio_risk_return_scatter.png
+09_notebook_final_downside_risk_comparison.png,Tail Risk Summary,"Compare portfolio VaR, Expected Shortfall, and drawdown risk.",3561,1772,195.88,True,Readable,..\outputs\charts\09_notebook_final_downside_risk_comparison.png
+09_notebook_final_worst_scenario_stress_loss.png,Stress Testing Summary,Compare worst scenario stress loss across portfolios.,3544,1778,236.7,True,Readable,..\outputs\charts\09_notebook_final_worst_scenario_stress_loss.png
+09_notebook_final_risk_limit_status_heatmap.png,Risk Limit Monitoring Summary,Show risk limit warning and breach status by portfolio and category.,3433,1758,266.05,True,Readable,..\outputs\charts\09_notebook_final_risk_limit_status_heatmap.png
+09_notebook_final_action_priority_summary.png,Recommended Action Summary,Summarize recommended risk management actions by priority.,3544,1772,202.58,True,Readable,..\outputs\charts\09_notebook_final_action_priority_summary.png
+09_notebook_final_portfolio_pnl_attribution_summary.png,P&L Attribution Summary,Compare final cumulative P&L across portfolios.,3525,1772,202.45,True,Readable,..\outputs\charts\09_notebook_final_portfolio_pnl_attribution_summary.png

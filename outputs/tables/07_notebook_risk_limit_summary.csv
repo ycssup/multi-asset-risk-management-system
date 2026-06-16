@@ -1,0 +1,5 @@
+﻿limit_table,description,number_of_limits
+risk_limit_framework_df,"General portfolio-level limits including concentration, diversification, liquidity-sensitive exposure, volatility, drawdown, VaR, Expected Shortfall, and stress loss",9
+asset_class_limit_df,Asset class exposure limits based on actual asset classes,9
+region_limit_df,Regional exposure limits based on actual regions,4
+liquidity_sensitive_ticker_df,Liquidity-sensitive ETF classification,3

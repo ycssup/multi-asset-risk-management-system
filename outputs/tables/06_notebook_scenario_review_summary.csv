@@ -1,0 +1,7 @@
+scenario_name,number_of_tickers,average_etf_shock_pct,worst_etf,worst_etf_shock_pct,best_etf,best_etf_shock_pct
+Equity Crash,10,-15.33,QQQ,-34.56,TLT,7.68
+Interest Rate Shock,10,-11.84,TLT,-23.05,GLD,-3.0
+Credit Spread Widening,10,-7.77,HYG,-16.14,TLT,4.61
+Inflation Shock,10,-9.55,TLT,-18.44,GLD,8.0
+Risk-On Rally,10,6.43,TLT,-4.61,QQQ,17.3
+Liquidity Shock,10,-12.05,VNQ,-23.18,TLT,4.61

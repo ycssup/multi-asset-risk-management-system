@@ -1,0 +1,11 @@
+ticker,security_name,asset_class,region,currency,exchange,description
+SPY,SPDR S&P 500 ETF Trust,US Equity,United States,USD,NYSE Arca,"ETF tracking the S&P 500 Index, used as a proxy for US large-cap equity exposure."
+QQQ,Invesco QQQ Trust,US Equity,United States,USD,NASDAQ,"ETF tracking the Nasdaq-100 Index, used as a proxy for US technology and growth equity exposure."
+EFA,iShares MSCI EAFE ETF,Developed Market Equity,Developed Markets ex-US,USD,NYSE Arca,ETF tracking developed market equities outside the US and Canada.
+EEM,iShares MSCI Emerging Markets ETF,Emerging Market Equity,Emerging Markets,USD,NYSE Arca,ETF tracking emerging market equities.
+AGG,iShares Core U.S. Aggregate Bond ETF,Investment Grade Bond,United States,USD,NYSE Arca,ETF tracking the broad US investment-grade bond market.
+TLT,iShares 20+ Year Treasury Bond ETF,Long Duration Treasury Bond,United States,USD,NASDAQ,ETF providing exposure to long-duration US Treasury bonds.
+LQD,iShares iBoxx Investment Grade Corporate Bond ETF,Investment Grade Credit,United States,USD,NYSE Arca,ETF providing exposure to US investment-grade corporate bonds.
+HYG,iShares iBoxx High Yield Corporate Bond ETF,High Yield Credit,United States,USD,NYSE Arca,ETF providing exposure to US high-yield corporate bonds.
+GLD,SPDR Gold Shares,Gold,Global / Commodity,USD,NYSE Arca,ETF providing exposure to gold prices.
+VNQ,Vanguard Real Estate ETF,REIT,United States,USD,NYSE Arca,ETF providing exposure to US real estate investment trusts.

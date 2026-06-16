@@ -1,0 +1,7 @@
+object_name,object_type,rows,columns,export_path
+portfolios,BASE TABLE,5,8,outputs\database_exports\portfolios.csv
+positions,BASE TABLE,50,6,outputs\database_exports\positions.csv
+prices,BASE TABLE,28780,8,outputs\database_exports\prices.csv
+returns,BASE TABLE,28770,3,outputs\database_exports\returns.csv
+securities,BASE TABLE,10,7,outputs\database_exports\securities.csv
+vw_portfolio_position_exposure,VIEW,50,14,outputs\database_exports\vw_portfolio_position_exposure.csv

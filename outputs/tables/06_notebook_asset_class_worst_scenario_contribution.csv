@@ -1,0 +1,46 @@
+scenario_name,portfolio_name,asset_class,asset_class_weight,asset_class_stress_return,asset_class_stress_pnl,asset_class_weight_pct,asset_class_stress_return_pct
+Equity Crash,Equal Weight Baseline Portfolio,Developed Market Equity,0.099999999995882,-0.024320464224134135,-243204.64225928258,9.9999999995882,-2.4320464224134133
+Equity Crash,Equal Weight Baseline Portfolio,Emerging Market Equity,0.099999999992983,-0.033919609880628365,-339196.09883130615,9.9999999992983,-3.3919609880628365
+Equity Crash,Equal Weight Baseline Portfolio,Gold,0.100000000004483,0.005000000000224151,50000.00000593001,10.000000000448301,0.5000000000224151
+Equity Crash,Equal Weight Baseline Portfolio,High Yield Credit,0.0999999999887473,-0.018558524191672438,-185585.241930415,9.99999999887473,-1.8558524191672439
+Equity Crash,Equal Weight Baseline Portfolio,Investment Grade Bond,0.099999999996487,0.0012599999999557364,12600.000000486867,9.999999999648699,0.12599999999557365
+Equity Crash,Equal Weight Baseline Portfolio,Investment Grade Credit,0.0999999999920317,-0.004599999999633458,-45999.999999728,9.99999999920317,-0.4599999999633458
+Equity Crash,Equal Weight Baseline Portfolio,Long Duration Treasury Bond,0.099999999995876,0.00768499999968307,76850.00000249993,9.9999999995876,0.7684999999683071
+Equity Crash,Equal Weight Baseline Portfolio,REIT,0.099999999995625,-0.026032115118207785,-260321.15120128175,9.999999999562501,-2.6032115118207786
+Equity Crash,Equal Weight Baseline Portfolio,US Equity,0.20000000003788498,-0.05985873412459945,-598587.3412901523,20.0000000037885,-5.985873412459945
+Equity Crash,Maximum Sharpe Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Gold,0.45099131458786285,0.022549565729393144,225495.65729362002,45.09913145878628,2.254956572939314
+Equity Crash,Maximum Sharpe Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Investment Grade Bond,0.11989353648152558,0.0015106585596672225,15106.585596651363,11.989353648152559,0.15106585596672226
+Equity Crash,Maximum Sharpe Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Maximum Sharpe Portfolio,US Equity,0.4291151489306116,-0.1482967633559036,-1482967.633556988,42.91151489306116,-14.829676335590362
+Equity Crash,Risk-Constrained Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Gold,0.1000000000098892,0.0050000000004944605,50000.00000593001,10.000000000988921,0.500000000049446
+Equity Crash,Risk-Constrained Portfolio,High Yield Credit,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,Investment Grade Bond,0.249999999999796,0.00314999999999743,31500.000000595104,24.9999999999796,0.314999999999743
+Equity Crash,Risk-Constrained Portfolio,Investment Grade Credit,0.20033156305140487,-0.009215251900364624,-92152.51900546238,20.033156305140487,-0.9215251900364624
+Equity Crash,Risk-Constrained Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Equity Crash,Risk-Constrained Portfolio,US Equity,0.4496684369389099,-0.13691294982431396,-1369129.4982701223,44.96684369389099,-13.691294982431396
+Equity Crash,Strategic Allocation Portfolio,Developed Market Equity,0.10000000000149865,-0.024320464225500132,-243204.64225928258,10.000000000149866,-2.4320464225500134
+Equity Crash,Strategic Allocation Portfolio,Emerging Market Equity,0.049999999999299924,-0.01695980494126679,-169598.0494156534,4.999999999929992,-1.695980494126679
+Equity Crash,Strategic Allocation Portfolio,Gold,0.030000000006895195,0.0015000000003447598,15000.000003711652,3.0000000006895196,0.15000000003447597
+Equity Crash,Strategic Allocation Portfolio,High Yield Credit,0.049999999997181924,-0.009279262096357392,-92792.6209652074,4.9999999997181925,-0.9279262096357392
+Equity Crash,Strategic Allocation Portfolio,Investment Grade Bond,0.1999999999943323,0.002519999999928587,25199.99999972948,19.99999999943323,0.2519999999928587
+Equity Crash,Strategic Allocation Portfolio,Investment Grade Credit,0.09999999999764835,-0.0045999999998918234,-45999.999999727996,9.999999999764835,-0.45999999998918234
+Equity Crash,Strategic Allocation Portfolio,Long Duration Treasury Bond,0.10000000000149264,0.00768500000011471,76850.00000249993,10.000000000149264,0.768500000011471
+Equity Crash,Strategic Allocation Portfolio,REIT,0.02000000000024823,-0.005206423023933957,-52064.23024025608,2.000000000024823,-0.5206423023933957
+Equity Crash,Strategic Allocation Portfolio,US Equity,0.35000000000140274,-0.09780873411588947,-978087.3411761124,35.000000000140275,-9.780873411588948
+Interest Rate Shock,Minimum Volatility Portfolio,Developed Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Emerging Market Equity,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Gold,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,High Yield Credit,0.19116131116315307,-0.02122029670026567,-212202.96700162647,19.11613111631531,-2.122029670026567
+Interest Rate Shock,Minimum Volatility Portfolio,Investment Grade Bond,0.808838688836847,-0.0770823270461515,-770823.2704577728,80.8838688836847,-7.708232704615151
+Interest Rate Shock,Minimum Volatility Portfolio,Investment Grade Credit,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,Long Duration Treasury Bond,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,REIT,0.0,0.0,0.0,0.0,0.0
+Interest Rate Shock,Minimum Volatility Portfolio,US Equity,0.0,0.0,0.0,0.0,0.0

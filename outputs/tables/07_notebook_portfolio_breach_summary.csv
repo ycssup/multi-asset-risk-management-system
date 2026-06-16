@@ -1,0 +1,6 @@
+﻿portfolio_name,total_monitoring_cases,number_of_breaches,number_of_warnings,number_within_limit,highest_status_rank,highest_severity_rank,overall_limit_status,overall_breach_severity
+Minimum Volatility Portfolio,22,5,1,16,3,3,Breach,High
+Maximum Sharpe Portfolio,22,5,0,17,3,3,Breach,High
+Risk-Constrained Portfolio,22,3,1,18,3,3,Breach,High
+Strategic Allocation Portfolio,22,0,2,20,2,2,Warning,Medium
+Equal Weight Baseline Portfolio,22,0,1,21,2,2,Warning,Medium

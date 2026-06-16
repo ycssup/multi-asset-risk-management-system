@@ -1,0 +1,11 @@
+portfolio_name,confidence_level,historical_var_pct,historical_expected_shortfall_pct,historical_var_usd,historical_expected_shortfall_usd,parametric_var_pct,parametric_expected_shortfall_pct,parametric_var_usd,parametric_expected_shortfall_usd,monte_carlo_var_pct,monte_carlo_expected_shortfall_pct,monte_carlo_var_usd,monte_carlo_expected_shortfall_usd,parametric_minus_historical_var_pct,monte_carlo_minus_historical_var_pct,parametric_minus_historical_es_pct,monte_carlo_minus_historical_es_pct
+Equal Weight Baseline Portfolio,0.95,0.97,1.52,97241.0,151846.0,1.04,1.32,104380.0,131730.0,1.05,1.32,105263.0,132436.0,0.07,0.08,-0.2,-0.2
+Equal Weight Baseline Portfolio,0.99,1.65,2.67,165063.0,266723.0,1.49,1.71,148985.0,171164.0,1.5,1.73,150108.0,172623.0,-0.16,-0.15,-0.96,-0.94
+Maximum Sharpe Portfolio,0.95,1.21,1.84,121098.0,184486.0,1.23,1.56,123495.0,156309.0,1.24,1.56,123508.0,155752.0,0.02,0.03,-0.28,-0.28
+Maximum Sharpe Portfolio,0.99,2.17,2.99,216869.0,298893.0,1.77,2.04,177012.0,203623.0,1.76,2.02,175943.0,202451.0,-0.4,-0.41,-0.95,-0.97
+Minimum Volatility Portfolio,0.95,0.46,0.74,45619.0,73556.0,0.51,0.64,50532.0,63614.0,0.5,0.63,50256.0,63183.0,0.05,0.04,-0.1,-0.11
+Minimum Volatility Portfolio,0.99,0.86,1.28,85936.0,128218.0,0.72,0.82,71868.0,82478.0,0.72,0.82,71529.0,81741.0,-0.14,-0.14,-0.46,-0.46
+Risk-Constrained Portfolio,0.95,0.97,1.51,96619.0,151472.0,1.02,1.29,102053.0,129008.0,1.03,1.29,102630.0,129468.0,0.05,0.06,-0.22,-0.22
+Risk-Constrained Portfolio,0.99,1.72,2.58,171535.0,258404.0,1.46,1.68,146015.0,167874.0,1.46,1.68,146135.0,168190.0,-0.26,-0.26,-0.9,-0.9
+Strategic Allocation Portfolio,0.95,0.93,1.51,92503.0,151294.0,1.03,1.3,102835.0,129814.0,1.03,1.3,103470.0,130050.0,0.1,0.1,-0.21,-0.21
+Strategic Allocation Portfolio,0.99,1.7,2.66,170106.0,265765.0,1.47,1.69,146836.0,168715.0,1.47,1.69,147192.0,168682.0,-0.23,-0.23,-0.97,-0.97
